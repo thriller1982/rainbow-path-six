@@ -1,0 +1,411 @@
+import RainbowSix.CertSound
+import RainbowSix.CertPlans
+
+namespace RainbowSix.Cert
+open RainbowSix.Check
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 0
+
+private def n0 : State := ⟨[⟨6,14,4⟩,⟨6,2,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],4,7⟩
+private def tn0 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn0 : finish [false,true,true,true] n0 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n0 2 4 3 4 [4] tn0 (by rfl)
+
+theorem ds6043x0 : oppositePlan ⟨[⟨6,14,4⟩,⟨6,2,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],4,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn0
+
+private def n1 : State := ⟨[⟨6,22,4⟩,⟨6,2,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn1 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn1 : finish [false,true,true,true] n1 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n1 2 4 3 4 [4] tn1 (by rfl)
+
+theorem ds6043x1 : oppositePlan ⟨[⟨6,22,4⟩,⟨6,2,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn1
+
+private def n2 : State := ⟨[⟨6,22,4⟩,⟨6,14,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn2 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn2 : finish [false,true,true,true] n2 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n2 2 4 3 4 [4] tn2 (by rfl)
+
+theorem ds6043x2 : oppositePlan ⟨[⟨6,22,4⟩,⟨6,14,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn2
+
+private def n3 : State := ⟨[⟨6,14,4⟩,⟨6,22,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn3 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn3 : finish [false,true,true,true] n3 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n3 2 4 3 4 [4] tn3 (by rfl)
+
+theorem ds6043x3 : oppositePlan ⟨[⟨6,14,4⟩,⟨6,22,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn3
+
+private def n4 : State := ⟨[⟨6,38,4⟩,⟨6,22,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩
+private def tn4 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn4 : finish [false,true,true,true] n4 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n4 2 4 3 4 [4] tn4 (by rfl)
+
+theorem ds6043x4 : oppositePlan ⟨[⟨6,38,4⟩,⟨6,22,3⟩,⟨6,7,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn4
+
+private def n5 : State := ⟨[⟨6,22,4⟩,⟨6,7,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn5 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn5 : finish [false,true,true,true] n5 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n5 2 4 3 4 [4] tn5 (by rfl)
+
+theorem ds6043x5 : oppositePlan ⟨[⟨6,22,4⟩,⟨6,7,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn5
+
+private def n6 : State := ⟨[⟨6,7,4⟩,⟨6,2,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],4,7⟩
+private def tn6 : Tree :=
+  .node [.reject 4855857,
+.reject 4331569,
+.reject 4331569,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn6 : finish [false,true,true,true] n6 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n6 2 4 3 4 [4] tn6 (by rfl)
+
+theorem ds6043x6 : oppositePlan ⟨[⟨6,7,4⟩,⟨6,2,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],4,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn6
+
+private def n7 : State := ⟨[⟨6,22,4⟩,⟨6,2,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn7 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn7 : finish [false,true,true,true] n7 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n7 2 4 3 4 [4] tn7 (by rfl)
+
+theorem ds6043x7 : oppositePlan ⟨[⟨6,22,4⟩,⟨6,2,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn7
+
+private def n8 : State := ⟨[⟨6,7,4⟩,⟨6,22,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn8 : Tree :=
+  .node [.reject 4855857,
+.reject 4331569,
+.reject 4331569,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn8 : finish [false,true,true,true] n8 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n8 2 4 3 4 [4] tn8 (by rfl)
+
+theorem ds6043x8 : oppositePlan ⟨[⟨6,7,4⟩,⟨6,22,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn8
+
+private def n9 : State := ⟨[⟨6,38,4⟩,⟨6,22,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩
+private def tn9 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn9 : finish [false,true,true,true] n9 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n9 2 4 3 4 [4] tn9 (by rfl)
+
+theorem ds6043x9 : oppositePlan ⟨[⟨6,38,4⟩,⟨6,22,3⟩,⟨6,14,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn9
+
+private def n10 : State := ⟨[⟨6,14,4⟩,⟨6,7,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn10 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn10 : finish [false,true,true,true] n10 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n10 2 4 3 4 [4] tn10 (by rfl)
+
+theorem ds6043x10 : oppositePlan ⟨[⟨6,14,4⟩,⟨6,7,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn10
+
+private def n11 : State := ⟨[⟨6,38,4⟩,⟨6,7,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩
+private def tn11 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn11 : finish [false,true,true,true] n11 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n11 2 4 3 4 [4] tn11 (by rfl)
+
+theorem ds6043x11 : oppositePlan ⟨[⟨6,38,4⟩,⟨6,7,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn11
+
+private def n12 : State := ⟨[⟨6,7,4⟩,⟨6,2,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn12 : Tree :=
+  .node [.reject 4855857,
+.reject 4331569,
+.reject 4331569,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn12 : finish [false,true,true,true] n12 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n12 2 4 3 4 [4] tn12 (by rfl)
+
+theorem ds6043x12 : oppositePlan ⟨[⟨6,7,4⟩,⟨6,2,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn12
+
+private def n13 : State := ⟨[⟨6,14,4⟩,⟨6,2,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn13 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn13 : finish [false,true,true,true] n13 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n13 2 4 3 4 [4] tn13 (by rfl)
+
+theorem ds6043x13 : oppositePlan ⟨[⟨6,14,4⟩,⟨6,2,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn13
+
+private def n14 : State := ⟨[⟨6,38,4⟩,⟨6,2,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩
+private def tn14 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn14 : finish [false,true,true,true] n14 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n14 2 4 3 4 [4] tn14 (by rfl)
+
+theorem ds6043x14 : oppositePlan ⟨[⟨6,38,4⟩,⟨6,2,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn14
+
+private def n15 : State := ⟨[⟨6,7,4⟩,⟨6,14,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩
+private def tn15 : Tree :=
+  .node [.reject 4855857,
+.reject 4331569,
+.reject 4331569,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn15 : finish [false,true,true,true] n15 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n15 2 4 3 4 [4] tn15 (by rfl)
+
+theorem ds6043x15 : oppositePlan ⟨[⟨6,7,4⟩,⟨6,14,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],5,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn15
+
+private def n16 : State := ⟨[⟨6,38,4⟩,⟨6,14,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩
+private def tn16 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn16 : finish [false,true,true,true] n16 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n16 2 4 3 4 [4] tn16 (by rfl)
+
+theorem ds6043x16 : oppositePlan ⟨[⟨6,38,4⟩,⟨6,14,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn16
+
+private def n17 : State := ⟨[⟨6,7,4⟩,⟨6,38,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩
+private def tn17 : Tree :=
+  .node [.reject 4855857,
+.reject 4331569,
+.reject 4331569,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn17 : finish [false,true,true,true] n17 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n17 2 4 3 4 [4] tn17 (by rfl)
+
+theorem ds6043x17 : oppositePlan ⟨[⟨6,7,4⟩,⟨6,38,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn17
+
+private def n18 : State := ⟨[⟨6,14,4⟩,⟨6,38,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩
+private def tn18 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn18 : finish [false,true,true,true] n18 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n18 2 4 3 4 [4] tn18 (by rfl)
+
+theorem ds6043x18 : oppositePlan ⟨[⟨6,14,4⟩,⟨6,38,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],6,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn18
+
+private def n19 : State := ⟨[⟨6,70,4⟩,⟨6,38,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],7,7⟩
+private def tn19 : Tree :=
+  .node [.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189,
+.reject 107189]
+private theorem pn19 : finish [false,true,true,true] n19 2 4 3 4 [4] = false :=
+  verify_sound [false,true,true,true] n19 2 4 3 4 [4] tn19 (by rfl)
+
+theorem ds6043x19 : oppositePlan ⟨[⟨6,70,4⟩,⟨6,38,3⟩,⟨6,22,1⟩,⟨6,4,0⟩,⟨4,0,1⟩,⟨0,1,2⟩,⟨1,3,3⟩,⟨3,2,4⟩,⟨2,0,5⟩,⟨0,8,6⟩],7,7⟩ (sevenRoute 6 false) 4 (dPlan 6 false 4 3) = false := pn19
+
+end RainbowSix.Cert

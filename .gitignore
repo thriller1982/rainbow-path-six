@@ -1,0 +1,9 @@
+.build-logs/
+.paper-build/
+*.olean
+*.ilean
+*.aux
+*.log
+*.out
+__pycache__/
+.lake/

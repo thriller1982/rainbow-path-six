@@ -1,0 +1,916 @@
+{
+  "roots": 56,
+  "modules": [
+    "Cert",
+    "CertPlans",
+    "CertSound",
+    "CertStarBase",
+    "CertStar50",
+    "CertStar51",
+    "CertStar60",
+    "CertStar61",
+    "CertStar120",
+    "CertStar121",
+    "CertStar200",
+    "CertStar201",
+    "CertC6045",
+    "CertC6120",
+    "CertC12045",
+    "CertC12120",
+    "CertC5045",
+    "CertC5120",
+    "CertC20045",
+    "CertC20120",
+    "CertD5041Part1",
+    "CertD5041",
+    "CertD5042Part1",
+    "CertD5042",
+    "CertD5043Part1",
+    "CertD5043",
+    "CertD5121Part1",
+    "CertD5121",
+    "CertD5122Part1",
+    "CertD5122",
+    "CertD5123Part1",
+    "CertD5123",
+    "CertD6041Part1",
+    "CertD6041",
+    "CertD6042Part1",
+    "CertD6042",
+    "CertD6043Part1",
+    "CertD6043",
+    "CertD6121Part1",
+    "CertD6121",
+    "CertD6122Part1",
+    "CertD6122",
+    "CertD6123Part1",
+    "CertD6123",
+    "CertD12041Part1",
+    "CertD12041",
+    "CertD12042Part1",
+    "CertD12042",
+    "CertD12043Part1",
+    "CertD12043",
+    "CertD12121Part1",
+    "CertD12121",
+    "CertD12122Part1",
+    "CertD12122",
+    "CertD12123Part1",
+    "CertD12123",
+    "CertD20041Part1",
+    "CertD20041",
+    "CertD20042Part1",
+    "CertD20042",
+    "CertD20043Part1",
+    "CertD20043",
+    "CertD20121Part1",
+    "CertD20121",
+    "CertD20122Part1",
+    "CertD20122",
+    "CertD20123Part1",
+    "CertD20123",
+    "CertD5031Part1",
+    "CertD5031",
+    "CertD5032Part1",
+    "CertD5032",
+    "CertD5132Part1",
+    "CertD5132",
+    "CertD5133Part1",
+    "CertD5133",
+    "CertD6031Part1",
+    "CertD6031",
+    "CertD6032Part1",
+    "CertD6032",
+    "CertD6132Part1",
+    "CertD6132",
+    "CertD6133Part1",
+    "CertD6133",
+    "CertD12031Part1",
+    "CertD12031",
+    "CertD12032Part1",
+    "CertD12032",
+    "CertD12132Part1",
+    "CertD12132",
+    "CertD12133Part1",
+    "CertD12133",
+    "CertD12033Part1",
+    "CertD12033Part2",
+    "CertD12033",
+    "CertD12131Part1",
+    "CertD12131Part2",
+    "CertD12131",
+    "CertD5033Part1",
+    "CertD5033Part2",
+    "CertD5033",
+    "CertD5131Part1",
+    "CertD5131Part2",
+    "CertD5131",
+    "CertD6033Part1",
+    "CertD6033Part2",
+    "CertD6033",
+    "CertD6131Part1",
+    "CertD6131Part2",
+    "CertD6131",
+    "CertD20031Part1",
+    "CertD20031",
+    "CertD20032Part1",
+    "CertD20032",
+    "CertD20132Part1",
+    "CertD20132",
+    "CertD20133Part1",
+    "CertD20133",
+    "CertD20033Part1",
+    "CertD20033Part2",
+    "CertD20033Part3",
+    "CertD20033Part4",
+    "CertD20033Part5",
+    "CertD20033Part6",
+    "CertD20033",
+    "CertD20131Part1",
+    "CertD20131Part2",
+    "CertD20131Part3",
+    "CertD20131Part4",
+    "CertD20131Part5",
+    "CertD20131Part6",
+    "CertD20131",
+    "CertFinite"
+  ],
+  "records": [
+    {
+      "D": false,
+      "w": 6,
+      "r": false,
+      "i": 4,
+      "j": 5,
+      "module": "CertC6045",
+      "count": 4155,
+      "chunks": 64,
+      "nodes": 69
+    },
+    {
+      "D": false,
+      "w": 6,
+      "r": true,
+      "i": 2,
+      "j": 0,
+      "module": "CertC6120",
+      "count": 4155,
+      "chunks": 64,
+      "nodes": 69
+    },
+    {
+      "D": false,
+      "w": 12,
+      "r": false,
+      "i": 4,
+      "j": 5,
+      "module": "CertC12045",
+      "count": 5266,
+      "chunks": 88,
+      "nodes": 95
+    },
+    {
+      "D": false,
+      "w": 12,
+      "r": true,
+      "i": 2,
+      "j": 0,
+      "module": "CertC12120",
+      "count": 5266,
+      "chunks": 88,
+      "nodes": 95
+    },
+    {
+      "D": false,
+      "w": 5,
+      "r": false,
+      "i": 4,
+      "j": 5,
+      "module": "CertC5045",
+      "count": 5364,
+      "chunks": 88,
+      "nodes": 95
+    },
+    {
+      "D": false,
+      "w": 5,
+      "r": true,
+      "i": 2,
+      "j": 0,
+      "module": "CertC5120",
+      "count": 5364,
+      "chunks": 88,
+      "nodes": 95
+    },
+    {
+      "D": false,
+      "w": 20,
+      "r": false,
+      "i": 4,
+      "j": 5,
+      "module": "CertC20045",
+      "count": 12051,
+      "chunks": 146,
+      "nodes": 155
+    },
+    {
+      "D": false,
+      "w": 20,
+      "r": true,
+      "i": 2,
+      "j": 0,
+      "module": "CertC20120",
+      "count": 12051,
+      "chunks": 146,
+      "nodes": 155
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": false,
+      "i": 4,
+      "j": 1,
+      "module": "CertD5041",
+      "parts": [
+        "CertD5041Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": false,
+      "i": 4,
+      "j": 2,
+      "module": "CertD5042",
+      "parts": [
+        "CertD5042Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": false,
+      "i": 4,
+      "j": 3,
+      "module": "CertD5043",
+      "parts": [
+        "CertD5043Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": true,
+      "i": 2,
+      "j": 1,
+      "module": "CertD5121",
+      "parts": [
+        "CertD5121Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": true,
+      "i": 2,
+      "j": 2,
+      "module": "CertD5122",
+      "parts": [
+        "CertD5122Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": true,
+      "i": 2,
+      "j": 3,
+      "module": "CertD5123",
+      "parts": [
+        "CertD5123Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": false,
+      "i": 4,
+      "j": 1,
+      "module": "CertD6041",
+      "parts": [
+        "CertD6041Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": false,
+      "i": 4,
+      "j": 2,
+      "module": "CertD6042",
+      "parts": [
+        "CertD6042Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": false,
+      "i": 4,
+      "j": 3,
+      "module": "CertD6043",
+      "parts": [
+        "CertD6043Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": true,
+      "i": 2,
+      "j": 1,
+      "module": "CertD6121",
+      "parts": [
+        "CertD6121Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": true,
+      "i": 2,
+      "j": 2,
+      "module": "CertD6122",
+      "parts": [
+        "CertD6122Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": true,
+      "i": 2,
+      "j": 3,
+      "module": "CertD6123",
+      "parts": [
+        "CertD6123Part1"
+      ],
+      "count": 261,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": false,
+      "i": 4,
+      "j": 1,
+      "module": "CertD12041",
+      "parts": [
+        "CertD12041Part1"
+      ],
+      "count": 342,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": false,
+      "i": 4,
+      "j": 2,
+      "module": "CertD12042",
+      "parts": [
+        "CertD12042Part1"
+      ],
+      "count": 342,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": false,
+      "i": 4,
+      "j": 3,
+      "module": "CertD12043",
+      "parts": [
+        "CertD12043Part1"
+      ],
+      "count": 342,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": true,
+      "i": 2,
+      "j": 1,
+      "module": "CertD12121",
+      "parts": [
+        "CertD12121Part1"
+      ],
+      "count": 342,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": true,
+      "i": 2,
+      "j": 2,
+      "module": "CertD12122",
+      "parts": [
+        "CertD12122Part1"
+      ],
+      "count": 342,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": true,
+      "i": 2,
+      "j": 3,
+      "module": "CertD12123",
+      "parts": [
+        "CertD12123Part1"
+      ],
+      "count": 342,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": false,
+      "i": 4,
+      "j": 1,
+      "module": "CertD20041",
+      "parts": [
+        "CertD20041Part1"
+      ],
+      "count": 1065,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": false,
+      "i": 4,
+      "j": 2,
+      "module": "CertD20042",
+      "parts": [
+        "CertD20042Part1"
+      ],
+      "count": 1065,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": false,
+      "i": 4,
+      "j": 3,
+      "module": "CertD20043",
+      "parts": [
+        "CertD20043Part1"
+      ],
+      "count": 1065,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": true,
+      "i": 2,
+      "j": 1,
+      "module": "CertD20121",
+      "parts": [
+        "CertD20121Part1"
+      ],
+      "count": 1065,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": true,
+      "i": 2,
+      "j": 2,
+      "module": "CertD20122",
+      "parts": [
+        "CertD20122Part1"
+      ],
+      "count": 1065,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": true,
+      "i": 2,
+      "j": 3,
+      "module": "CertD20123",
+      "parts": [
+        "CertD20123Part1"
+      ],
+      "count": 1065,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": false,
+      "i": 3,
+      "j": 1,
+      "module": "CertD5031",
+      "parts": [
+        "CertD5031Part1"
+      ],
+      "count": 1945,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": false,
+      "i": 3,
+      "j": 2,
+      "module": "CertD5032",
+      "parts": [
+        "CertD5032Part1"
+      ],
+      "count": 1945,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": true,
+      "i": 3,
+      "j": 2,
+      "module": "CertD5132",
+      "parts": [
+        "CertD5132Part1"
+      ],
+      "count": 1945,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": true,
+      "i": 3,
+      "j": 3,
+      "module": "CertD5133",
+      "parts": [
+        "CertD5133Part1"
+      ],
+      "count": 1945,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": false,
+      "i": 3,
+      "j": 1,
+      "module": "CertD6031",
+      "parts": [
+        "CertD6031Part1"
+      ],
+      "count": 2513,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": false,
+      "i": 3,
+      "j": 2,
+      "module": "CertD6032",
+      "parts": [
+        "CertD6032Part1"
+      ],
+      "count": 2513,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": true,
+      "i": 3,
+      "j": 2,
+      "module": "CertD6132",
+      "parts": [
+        "CertD6132Part1"
+      ],
+      "count": 2513,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": true,
+      "i": 3,
+      "j": 3,
+      "module": "CertD6133",
+      "parts": [
+        "CertD6133Part1"
+      ],
+      "count": 2513,
+      "chunks": 20,
+      "nodes": 20
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": false,
+      "i": 3,
+      "j": 1,
+      "module": "CertD12031",
+      "parts": [
+        "CertD12031Part1"
+      ],
+      "count": 3587,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": false,
+      "i": 3,
+      "j": 2,
+      "module": "CertD12032",
+      "parts": [
+        "CertD12032Part1"
+      ],
+      "count": 3587,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": true,
+      "i": 3,
+      "j": 2,
+      "module": "CertD12132",
+      "parts": [
+        "CertD12132Part1"
+      ],
+      "count": 3587,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": true,
+      "i": 3,
+      "j": 3,
+      "module": "CertD12133",
+      "parts": [
+        "CertD12133Part1"
+      ],
+      "count": 3587,
+      "chunks": 27,
+      "nodes": 27
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": false,
+      "i": 3,
+      "j": 3,
+      "module": "CertD12033",
+      "parts": [
+        "CertD12033Part1",
+        "CertD12033Part2"
+      ],
+      "count": 10267,
+      "chunks": 134,
+      "nodes": 147
+    },
+    {
+      "D": true,
+      "w": 12,
+      "r": true,
+      "i": 3,
+      "j": 1,
+      "module": "CertD12131",
+      "parts": [
+        "CertD12131Part1",
+        "CertD12131Part2"
+      ],
+      "count": 10267,
+      "chunks": 134,
+      "nodes": 147
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": false,
+      "i": 3,
+      "j": 3,
+      "module": "CertD5033",
+      "parts": [
+        "CertD5033Part1",
+        "CertD5033Part2"
+      ],
+      "count": 11927,
+      "chunks": 142,
+      "nodes": 160
+    },
+    {
+      "D": true,
+      "w": 5,
+      "r": true,
+      "i": 3,
+      "j": 1,
+      "module": "CertD5131",
+      "parts": [
+        "CertD5131Part1",
+        "CertD5131Part2"
+      ],
+      "count": 11927,
+      "chunks": 142,
+      "nodes": 160
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": false,
+      "i": 3,
+      "j": 3,
+      "module": "CertD6033",
+      "parts": [
+        "CertD6033Part1",
+        "CertD6033Part2"
+      ],
+      "count": 11927,
+      "chunks": 142,
+      "nodes": 160
+    },
+    {
+      "D": true,
+      "w": 6,
+      "r": true,
+      "i": 3,
+      "j": 1,
+      "module": "CertD6131",
+      "parts": [
+        "CertD6131Part1",
+        "CertD6131Part2"
+      ],
+      "count": 11927,
+      "chunks": 142,
+      "nodes": 160
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": false,
+      "i": 3,
+      "j": 1,
+      "module": "CertD20031",
+      "parts": [
+        "CertD20031Part1"
+      ],
+      "count": 12239,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": false,
+      "i": 3,
+      "j": 2,
+      "module": "CertD20032",
+      "parts": [
+        "CertD20032Part1"
+      ],
+      "count": 12239,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": true,
+      "i": 3,
+      "j": 2,
+      "module": "CertD20132",
+      "parts": [
+        "CertD20132Part1"
+      ],
+      "count": 12239,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": true,
+      "i": 3,
+      "j": 3,
+      "module": "CertD20133",
+      "parts": [
+        "CertD20133Part1"
+      ],
+      "count": 12239,
+      "chunks": 73,
+      "nodes": 73
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": false,
+      "i": 3,
+      "j": 3,
+      "module": "CertD20033",
+      "parts": [
+        "CertD20033Part1",
+        "CertD20033Part2",
+        "CertD20033Part3",
+        "CertD20033Part4",
+        "CertD20033Part5",
+        "CertD20033Part6"
+      ],
+      "count": 64413,
+      "chunks": 710,
+      "nodes": 783
+    },
+    {
+      "D": true,
+      "w": 20,
+      "r": true,
+      "i": 3,
+      "j": 1,
+      "module": "CertD20131",
+      "parts": [
+        "CertD20131Part1",
+        "CertD20131Part2",
+        "CertD20131Part3",
+        "CertD20131Part4",
+        "CertD20131Part5",
+        "CertD20131Part6"
+      ],
+      "count": 64413,
+      "chunks": 710,
+      "nodes": 783
+    }
+  ]
+}

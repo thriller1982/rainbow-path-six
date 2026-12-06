@@ -1,0 +1,183 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=26mm]{geometry}
+\usepackage{amsmath,amssymb,longtable,booktabs,array,calc,fontspec}
+
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue]{hyperref}
+\hypersetup{pdftitle={Average degree six forces a six-edge rainbow path},pdfauthor={thriller1982}}
+\providecommand{\tightlist}{\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}}
+\newcounter{none}
+\providecommand{\pandocbounded}[1]{#1}
+\setlength{\parskip}{5pt}
+\setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{center}
+  {\LARGE\bfseries Average degree six forces\\[3pt] a six-edge rainbow path\par}
+  \vspace{9pt}
+  \href{https://github.com/thriller1982}{\texttt{thriller1982}}
+\end{center}
+\textbf{Abstract.} We prove that every proper edge colouring of a finite, nonempty subgraph of a Boolean hypercube with average degree at least six contains a rainbow simple path on six edges. This settles the case \(d=6\) of Crawford, Sankar, Schildkraut and Spiro's Conjecture 4.3. We reduce the proof to four bounded local checks and a token argument, give the normalization that proves coverage, and distinguish exhaustive checks from experimental stress tests.
+
+\section{Statement and trail support}\label{statement-and-trail-support}
+
+\textbf{Theorem.} Let \(G\) be a finite nonempty subgraph of a Boolean hypercube with a proper edge colouring. If \(G\) contains no six-edge rainbow simple path, then \[
+|E(G)|\le 3|V(G)|-1.
+\] The subgraph need not be induced. Coordinates and colours are independent labels; the same colour can occur in different coordinate directions on nonadjacent edges.
+
+A rainbow \emph{trail} has distinct edge colours, but may revisit a vertex. In a simple path all vertices are distinct. Assume throughout that the ambient graph \(G\) lacks a six-edge rainbow simple path. The support of a trail consists of exactly its traversed edges. It is connected, and any simple path in it is rainbow.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  The hypercube is bipartite, so any cycle in the support must have length four or six: an even cycle of length at least eight contains a simple six-edge path. If there is a six-cycle, any edge to a vertex outside that cycle can be followed by five cycle edges to obtain a six-edge simple path. Connectivity therefore puts the entire support on the six vertices. A chord must join opposite vertices of the cycle. If there are two chords, rotation or reflection gives chords \(03\) and \(14\) in cyclic labels. Then vertices \(0,4\) have three common neighbours (\(1,3,5\)), impossible in a hypercube, where two different vertices with a common neighbour differ in exactly two coordinates. This support has at most seven edges; equality means a six-cycle with one chord.
+\item
+  In the absence of a six-cycle, two distinct squares cannot share an edge: the complementary three-edge arcs form a six-cycle. Two vertices opposite in a square determine its two remaining vertices uniquely, so distinct squares cannot share two opposite vertices. Squares meeting only at one vertex give a simple path by concatenating two three-edge arcs. For disjoint squares, a shortest connecting path, with a three-edge arc appended at each end, likewise contains a six-edge simple path. Thus there is at most one square.
+\item
+  An acyclic support makes the trail itself simple, hence of length at most five. If there is just one cycle and it is a square, all remaining edges are bridges. The four square edges must be traversed consecutively and the trail returns to the corner at which it enters the square. A simple tail can precede or follow that closed segment; the tails are disjoint apart from the shared corner and otherwise avoid the square. Each tail has at most two edges, since three tail edges and a three-edge square arc would form a simple path of length six.
+\end{enumerate}
+
+Thus eight steps require a square with two two-edge tails at one corner. A seven-step trail is either a six-cycle with one chord or a square with two tails of lengths two and one. We call the latter support \emph{square type}.
+
+\section{Eliminating eight-step trails and chorded six-cycles}\label{eliminating-eight-step-trails-and-chorded-six-cycles}
+
+\textbf{Finite lemma A.} If the two outer tips of an eight-step trail and the corner opposite their common square corner all have degree at least four, there is a six-edge rainbow simple path.
+
+\textbf{Finite lemma B.} If all the vertices of a seven-step support consisting of a chorded six-cycle have degree at least four, there is a six-edge rainbow simple path.
+
+Represent vertices by bit masks and write \(\oplus\) for exclusive-or. Two cube vertices are adjacent exactly when their exclusive-or is a single bit.
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Roots for A.} The square is \((0,1,3,2)\), the first two tail vertices are \(4,8\), and the outer tips are \(w=4\oplus2^j\) and \(z=8\oplus2^\ell\). Use \(j\in\{0,1,3,4\}\) and \(\ell\in\{0,1,2,4\}\), allowing also \(\ell=5\) when \(j=4\). Exclude \(w=z\) to obtain sixteen roots. The eight edges have colours \(0\) through \(7\). Complete degrees at \(w,z,3\) in that order.
+\item
+  \textbf{Root for B.} The chord divides the six-cycle into two squares sharing that edge. Their other axes differ. Normalize to the chord \(01\) and the three-edge paths \((0,2,3,1)\), \((0,4,5,1)\). Edges \((01,02,23,31,04,45,51)\) have colours \(0\) through \(6\), respectively. Complete degrees at \(0,1,2,3,4\); the sixth vertex need not be completed to obtain the contradiction.
+\end{itemize}
+
+\textbf{Completion and coverage.} For each prescribed vertex, extend to current degree four. In each extension try an existing axis or one fresh axis, and independently an existing colour or one fresh colour. The other endpoint may already be present. Reject repeated edges, clashes of colours at an endpoint, and any branch that creates a six-edge rainbow simple path. An unused axis or colour is independently renamed to the next label at its first occurrence. For a fixed target vertex, order the chosen additional old axes by their labels, then take the chosen fresh axes in the order of their first naming. Hence an increasing-axis search at each target covers any real completion. Previously added edges count towards that vertex's degree. Any partial subgraph of a real counterexample survives the forbidden-path test.
+
+The incremental DFS in \texttt{local.cjs\ H\ 8} tests extensions from both ends of a newly inserted edge. A forbidden path created for the first time contains that edge and hence splits into two extensions at the edge. The all-vertex DFS in \texttt{verify.cjs\ eight\ theta} instead starts at each vertex of the current graph. Both DFS variants track used colours and visited vertices. Their outputs agree:
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}lrl@{}}
+\toprule\noalign{}
+Lemma & Roots & States after successive completed degrees \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+A & 16 & 1080, 404, 0 \\
+B & 1 & 4, 32, 880, 39600, 0 \\
+\end{longtable}
+}
+
+In a graph of minimum degree at least four these facts restrict all rainbow trails to at most seven steps, with only square-type trails surviving at length seven. A longer trail would have an eight-step prefix.
+
+\section{The outer tip of a square-type trail}\label{the-outer-tip-of-a-square-type-trail}
+
+Write the square \(a,b,c,d\) with sequential edge colours \(1,2,3,4\). The two-edge tail \(a,u,w\) has colours \(A,B\), and the one-edge tail \(a,z\) has colour \(C\). All seven colours differ.
+
+Translate \(a\) to \(0\) and write \(b=x,d=y,u=i,w=i+j\), with \(x,y,i\) distinct axes and \(j\ne i\); addition means exclusive-or. Hence \(w\) can be adjacent to at most one of \(b,d\), corresponding to \(j=x\) or \(j=y\), respectively. It is in the same part as \(a,c\).
+
+The two five-edge paths \((w,u,a,b,c,d)\) and \((w,u,a,d,c,b)\) use the same vertices and have common colours \(A,B,2,3\). An edge from \(w\) to a vertex outside that set of vertices must use a common colour, since otherwise one of the paths can be extended to a forbidden path. The colour \(B\) already occurs on \(wu\). A contact with the square can be assumed to join \(w\) to \(b\) by reflection. A colour on \(wb\) outside \(\{1,2,3,4,A,B\}\) would make the squares \((a,b,w,u)\) and \((a,b,c,d)\) a seven-colour chorded six-cycle, contrary to B in the minimum-degree-four setting. Colours \(1,2,B\) conflict at \(b\) or \(w\). Colour \(4\) creates the rainbow simple path \((z,a,u,w,b,c,d)\). Thus the contact colour belongs to \(\{A,3\}\) in this orientation and to \(\{A,2,3\}\) under either orientation. Properness and minimum degree four give \[
+d(w)=4,\qquad \chi(E(w))=\{A,B,2,3\}.
+\]
+
+\section{Opposite traversals: two bounded checks}\label{opposite-traversals-two-bounded-checks}
+
+Put the colours in a total order. Two trails share an edge \emph{oppositely} if they traverse that edge in different directions. In this section the trails are strictly increasing in colour.
+
+\subsection{C. No six-step opposite partner at a middle square edge}\label{c.-no-six-step-opposite-partner-at-a-middle-square-edge}
+
+If every rainbow trail has at most seven steps, a seven-step square-type trail cannot share its second or third square edge oppositely with an increasing six-step trail.
+
+Delete the shared edge and at each endpoint concatenate the prefix of one trail with the suffix of the other. The prefix colours are earlier than the shared edge and suffix colours later, so the resulting trails are rainbow. If the shared edge has zero-based indices \(i,j\) in the long and short trails, the resulting lengths are \(i+5-j\) and \(j+6-i\), both at most seven. Thus \(i-2\le j\le i+1\).
+
+Starting from the long tail, normalize the seven-step trail to \((w,4,0,1,3,2,0,8)\) with \(w\in\{5,6,12,20\}\). These cases correspond to the final axis of the long tail being one of the two square directions, the short tail's axis or a fresh axis. Also use the reversed trail. In the chosen orientation the colours of the long trail in time order are \(0,\dots,6\). The shared edge index \(i\) is \(3,4\) in the forward orientation, and \(2,3\) in the reverse orientation. For each \((i,j)\), start with the oppositely directed shared edge, extend its start backwards by \(j\) steps and its end forwards by \(5-j\) steps.
+
+\begin{itemize}
+\tightlist
+\item
+  At each step try every currently known axis and a new axis. For an existing edge use its assigned colour. For a new edge choose among currently known colours and a new colour, discarding colour conflicts and newly formed forbidden paths.
+\item
+  Do not reuse a colour already on the opposite trail, including the shared colour. Repeated vertices are allowed. Old colours \(0\) through \(6\) must decrease during backward extension and lie before the shared colour, and must increase during forward extension and lie after the shared colour. Other ordering restrictions on the fresh colours may be relaxed; this enumerates a superset of the actual possibilities.
+\item
+  Every real opposite trail is built in the same step order. Rename each fresh axis and colour on its first appearance; edges between two previously seen vertices are still available if the actual trail uses them. There is no bound on the ambient dimension in this coverage argument.
+\end{itemize}
+
+The directional search \texttt{verify.cjs\ opposite} finds no six-step opposite partner. A separate \texttt{partners.cjs\ 6} check instead enumerates the geometric supports of six-step trails and then assigns colours. The supports are a six-cycle, a square with a two-edge tail, and a square with two one-edge tails at the same corner. It agrees. A seven-step opposite partner would contain a six-step consecutive segment including the shared edge, so it too is excluded.
+
+\subsection{D. A five-step opposite partner can share only its first or last step}\label{d.-a-five-step-opposite-partner-can-share-only-its-first-or-last-step}
+
+Suppose now that minimum degree is at least four. A five-step increasing trail sharing one of the two middle square edges oppositely can share only at its first or last step.
+
+Use the same eight oriented roots, but complete the four-edge star at \(w\) first. The forced palettes from the preceding section, in the chosen time labels, are \(\{0,1,3,4\}\) forwards and \(\{2,3,5,6\}\) backwards. The known long-tail edge has colour \(0\) forwards and \(6\) backwards. The three completion colours are respectively \(1,3,4\) or \(2,3,5\). In this fixed colour order enumerate the axis and its unique endpoint, rejecting repeated edges, conflicts and forbidden paths. Every actual star is covered: these are precisely the colours at \(w\), and a fresh axis is labelled at first use.
+
+For each of the two middle square edges and \(j=0,\dots,4\), look for a five-step opposite trail by extending backwards \(j\) and forwards \(4-j\) steps as above. It may use any star or long-trail edge or revisit a vertex; new colours are again subject to relaxed ordering. There are at most four additional opposite edges.
+
+{\def\LTcaptype{none} % do not increment counter
+\begin{longtable}[]{@{}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2222}}
+  >{\raggedleft\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2222}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2778}}
+  >{\centering\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2778}}@{}}
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedleft
+\(w\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
+Stars per orientation
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Forward branches by \(j=0,\dots,4\)
+\end{minipage} & \begin{minipage}[b]{\linewidth}\centering
+Reverse branches by \(j=0,\dots,4\)
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+5 & 20 & \(0,0,0,0,292\) & \(292,0,0,0,0\) \\
+6 & 20 & \(0,0,0,0,292\) & \(292,0,0,0,0\) \\
+12 & 27 & \(0,0,0,0,376\) & \(376,0,0,0,0\) \\
+20 & 73 & \(0,0,0,0,1710\) & \(1710,0,0,0,0\) \\
+\end{longtable}
+}
+
+These are branch counts, not counts of isomorphism classes. \texttt{five-check.cjs} searches for forbidden paths from every vertex. The independent \texttt{five-profiles.cjs} reverses the order of the completion: enumerate the five-step geometry and its colours, enforce time order and use incremental two-sided DFS, then complete the three forced colour edges at \(w\). A five-step support is a simple path or a square with a one-edge tail. The second version finds 96 end-step branches and none at an internal step. Its two positive witnesses replay successfully with the actual swapping rule, one showing a first-step partner and one a last-step partner. Only the internal zeros are needed for D.
+
+\section{Tokens and the strict inequality}\label{tokens-and-the-strict-inequality}
+
+First assume minimum degree at least four. Place a token at each vertex. Process colours in their fixed total order, and for each colour swap the tokens across every edge of that colour. Since its edges form a matching, the swaps are well defined. Each edge accounts for two moves, one in each direction. With \(n=|V(G)|\) and \(m=|E(G)|\) the sum of token lengths is \(2m\). Each token follows an increasing rainbow trail of length at most seven.
+
+A seven-step token charges the opposite token at each of its two middle square-edge traversals. By C each recipient has length \(\ell\le5\). A directed traversal receives at most one charge. A token of length \(\ell\le4\) therefore receives \(q\le\ell\le2(6-\ell)\) charges. A length-five token receives at most two by D, one each at its first and last moves. If \(L\) tokens have length seven and \(D=\sum_{\ell\le5}(6-\ell)\) is the total deficit of the short tokens, then \[
+2L=\sum q\le 2D,\qquad 2m=6n+L-D.
+\] To force strictness choose an order as follows.
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  \textbf{A seven-step rainbow trail exists.} Its long tail tip \(w\) has degree four. Choose any incident edge \(vw\), put its colour first and the other three colours at \(w\) last. The token initially at \(v\) first moves to \(w\), and can make at most three more moves. Its first move cannot receive a charge: the opposite token also makes its first move at that swap, not a middle square traversal. Thus \(q\le\ell-1<2(6-\ell)\) for this token. Hence \(2L\le2D-1\), giving \(2m\le6n-1\), and parity improves this to \(2m\le6n-2\).
+\item
+  \textbf{There is no seven-step rainbow trail.} All tokens have length at most six. There is a vertex of degree at most five: otherwise greedily choose the first four directions and colours to be distinct within their respective lists. At most \(0,1,3,5\) edges are excluded at the four steps because the back edge counts in both lists. At step five avoid the first four colours and the third direction; at step six avoid the first five colours. Consecutive directions differ, every block of four contains at least three axes, and all six steps contain at least four axes. A closed consecutive segment must have even length and use each of its axes an even number of times, so none can occur. This would give a six-edge rainbow simple path. Choose a vertex of degree at most five and put all its incident colours last. Its starting token moves at most five times, yielding \(2m\le6n-1\), and again \(2m\le6n-2\).
+\end{enumerate}
+
+For a general nonempty graph, repeatedly remove a vertex of current degree at most three, stopping at a nonempty four-core or a single vertex. Both cases satisfy \(m\le 3n-1\). Restoring a deleted vertex adds at most three edges, so induction gives the bound for \(G\).
+
+\clearpage
+\section{Reproduction and verification boundary}\label{reproduction-and-verification-boundary}
+
+The local enumeration is exhaustive only on the rooted configurations covered by the reductions above. The first two checks add at most eight edges, C at most five, and D at most three for the star and four for the opposite trail. The two JavaScript implementations use different searches and agree on the exclusions used in the proof. The two end-step examples and 2,304 fixed-seed tests in \(Q_6,Q_7,Q_8\) are corroborating checks, not premises of the theorem. The release includes the separate Lean reproduction workflow.
+
+\paragraph{Lean kernel verification.}
+The Lean 4.14.0 development verifies the theorem end to end using only Init. Normalization, extension coverage and path-witness soundness connect the finite search to arbitrary cube subgraphs. The finite checker verifies eight extreme cases of C and 48 rooted cases of D, including the forced stars. For interior positions in C, a consecutive five-step subtrail preserves the interior shared edge, so D suffices. The two JavaScript implementations are independent cross-checks, not trusted inputs to Lean.
+
+The actual charging rule and degree peeling lead to two declarations in \texttt{RainbowSix.Main}:
+\texttt{cube\_noSix\_edge\_bound} and \texttt{cube\_avg\_six\_hasSix}.
+Neither has a finite-exclusion premise. A clean rebuild checked all 182 modules and audited 151 declarations under \texttt{--trust=0}; the two theorems use only the standard foundational axioms.
+
+\textbf{Reference.} N. Crawford, M. Sankar, C. Schildkraut and S. Spiro, \href{https://arxiv.org/abs/2508.14186}{Rainbow trees in hypercubes}, Conjecture 4.3, arXiv:2508.14186.
+
+© 2026 thriller1982. This article is licensed under \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+
+\end{document}
