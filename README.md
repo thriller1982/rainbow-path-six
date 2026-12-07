@@ -25,3 +25,6 @@
 
 代码 MIT；论文和文档 CC BY 4.0。作者 [thriller1982](https://github.com/thriller1982)。公开源码见 [GitHub 仓库](https://github.com/thriller1982/rainbow-path-six)。发布版以仓库中已验收的 Lean 源码和静态证书为准；历史生成脚本不复现最终补星汇总补丁，核验脚本不会调用它。
 
+## How to cite
+
+**thriller1982** ([ORCID 0009-0005-9968-512X](https://orcid.org/0009-0005-9968-512X)). Cite the archived version via [DOI 10.5281/zenodo.24895766](https://doi.org/10.5281/zenodo.24895766) or use [CITATION.cff](CITATION.cff).
